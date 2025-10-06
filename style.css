@@ -67,6 +67,7 @@ body.dark-mode .fa-moon {
   display: none;
 }
 
+/* stop watch styles*/
 .stop-watch {
   display: flex;
   flex-direction: column;
@@ -77,16 +78,16 @@ body.dark-mode .fa-moon {
 }
 
 .sw-circle {
-  width: 300px;
-  height: 300px;
+  width: 250px;
+  height: 250px;
   border: 10px solid #333;
   border-radius: 50%;
   position: relative;
 }
 
 .progress-hand {
-  width: 300px;
-  height: 300px;
+  width: 250px;
+  height: 250px;
   border-radius: 50%;
   border: 10px solid transparent;
   position: absolute;
@@ -106,6 +107,7 @@ body.dark-mode .fa-moon {
   font-weight: bold;
 }
 
+/* buttons styles*/
 .buttons {
   display: flex;
   flex-direction: row;
@@ -125,6 +127,10 @@ body.dark-mode .fa-moon {
   text-align: center;
   list-style: none;
   padding: 0;
+}
+
+ul > li {
+  font-size: 20px;
 }
 
 /* media queries*/
@@ -156,6 +162,10 @@ body.dark-mode .fa-moon {
   }
 }
 
+ul > li {
+  font-size: 20px;
+}
+
 @media screen and (max-width: 750px) {
   .sw-circle {
     width: 200px;
@@ -181,5 +191,9 @@ body.dark-mode .fa-moon {
 
   .toggleBtn > i {
     font-size: 20px;
+  }
+
+  ul > li {
+    font-size: 16px;
   }
 }

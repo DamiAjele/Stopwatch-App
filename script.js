@@ -6,14 +6,13 @@ toggleBtn.addEventListener("click", () => {
   body.classList.toggle("dark-mode");
 });
 
-// play/pause
+// Time Display
 const timeDisplay = document.querySelector(".time-display");
-const playPauseBtn = document.querySelector(".startStop");
 const progressHand = document.querySelector(".progress-hand");
 
 let timer = null;
 let seconds = 0;
-let running = false; // track play/pause state
+let running = false;
 
 // Function to format time
 function formatTime(sec) {
@@ -40,42 +39,43 @@ function updateStopwatch() {
   progressHand.style.transform = `rotate(${rotation}deg)`;
 }
 
-// Play/Pause button handler
+// Play/Pause button
+const playPauseBtn = document.querySelector(".startStop");
 playPauseBtn.addEventListener("click", () => {
   if (!running) {
     // Start
     timer = setInterval(updateStopwatch, 1000);
-    playPauseBtn.innerHTML = `<i class="fa fa-pause"></i>`; // swap icon
+    playPauseBtn.innerHTML = `<i class="fa fa-pause"></i>`; // swaps to pause icon
     running = true;
   } else {
     // Pause
     clearInterval(timer);
-    playPauseBtn.innerHTML = `<i class="fa fa-play"></i>`; // swap back
+    playPauseBtn.innerHTML = `<i class="fa fa-play"></i>`; // swaps to play icon
     running = false;
   }
 });
 
-// reset
+// reset button
 resetBtn = document.querySelector(".reset");
 resetBtn.addEventListener("click", () => {
   seconds = 0;
   timeDisplay.textContent = "00:00:00";
-  hand.style.transform = "rotate(0deg)";
+  progressHand.style.transform = "rotate(0deg)";
   lapsList.innerHTML = ""; // clear laps
 });
 
-// stop
+// stop button
 stopBtn = document.querySelector(".stop");
 stopBtn.addEventListener("click", () => {
   clearInterval(timer);
   running = false;
   seconds = 0;
   timeDisplay.textContent = "00:00:00";
-  hand.style.transform = "rotate(0deg)";
+  progressHand.style.transform = "rotate(0deg)";
   playPauseBtn.innerHTML = `<i class="fa fa-play"></i>`;
 });
 
-// lap
+// lap button
 lapBtn = document.querySelector(".lap");
 const lapsList = document.getElementById("lapsList");
 lapBtn.addEventListener("click", () => {
