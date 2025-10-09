@@ -7,8 +7,8 @@
 }
 
 :root {
-  --background-light-color: #f0f0f0;
-  --background-dark-color: #121212;
+  --background-light-color: #ff0000;
+  --background-dark-color: #8b0000;
   --text-light-color: #333;
   --text-dark-color: #f0f0f0;
   --font-family: "DM Sans", sans-serif;
@@ -75,27 +75,7 @@ body.dark-mode .fa-moon {
   align-items: center;
   margin: 50px auto;
   height: 50vh;
-}
-
-.sw-circle {
-  width: 250px;
-  height: 250px;
-  border: 10px solid #333;
-  border-radius: 50%;
   position: relative;
-}
-
-.progress-hand {
-  width: 250px;
-  height: 250px;
-  border-radius: 50%;
-  border: 10px solid transparent;
-  position: absolute;
-  top: -10px;
-  left: -10px;
-  border-top-color: #32cd32;
-  transform: rotate(0deg);
-  transition: transform 0.2s linear;
 }
 
 .time-display {
@@ -103,8 +83,8 @@ body.dark-mode .fa-moon {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  font-size: 2.5rem;
   font-weight: bold;
+  font-size: 2.5rem;
 }
 
 /* buttons styles*/
@@ -128,6 +108,16 @@ body.dark-mode .fa-moon {
   list-style: none;
   padding: 0;
 }
+button {
+  cursor: pointer;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #32cd32;
+  color: white;
+  transition: background-color 0.3s;
+}
 
 ul > li {
   font-size: 20px;
@@ -135,22 +125,8 @@ ul > li {
 
 /* media queries*/
 @media screen and (max-width: 1200px) {
-  .sw-circle {
-    width: 250px;
-    height: 250px;
-  }
-
-  .progress-hand {
-    width: 250px;
-    height: 250px;
-    border-width: 10px;
-    top: -10px;
-    left: -10px;
-    border-top-color: #32cd32;
-  }
-
   .time-display {
-    font-size: 2rem;
+    font-size: 2.5rem;
   }
 
   .buttons > .Btn > i {
@@ -160,27 +136,18 @@ ul > li {
   .toggleBtn > i {
     font-size: 25px;
   }
-}
 
-ul > li {
-  font-size: 20px;
+  ul > li {
+    font-size: 20px;
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: row;
+  }
 }
 
 @media screen and (max-width: 750px) {
-  .sw-circle {
-    width: 200px;
-    height: 200px;
-  }
-
-  .progress-hand {
-    width: 200px;
-    height: 200px;
-    border-width: 10px;
-    top: -10px;
-    left: -10px;
-    border-top-color: #32cd32;
-  }
-
   .time-display {
     font-size: 1.5rem;
   }
@@ -195,5 +162,11 @@ ul > li {
 
   ul > li {
     font-size: 16px;
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
   }
 }

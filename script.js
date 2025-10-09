@@ -8,7 +8,6 @@ toggleBtn.addEventListener("click", () => {
 
 // Time Display
 const timeDisplay = document.querySelector(".time-display");
-const progressHand = document.querySelector(".progress-hand");
 
 let timer = null;
 let seconds = 0;
@@ -33,10 +32,6 @@ function formatTime(sec) {
 function updateStopwatch() {
   seconds++;
   timeDisplay.textContent = formatTime(seconds);
-
-  // Each second = 6° (360° / 60s)
-  let rotation = (seconds % 60) * 6;
-  progressHand.style.transform = `rotate(${rotation}deg)`;
 }
 
 // Play/Pause button
@@ -60,7 +55,6 @@ resetBtn = document.querySelector(".reset");
 resetBtn.addEventListener("click", () => {
   seconds = 0;
   timeDisplay.textContent = "00:00:00";
-  progressHand.style.transform = "rotate(0deg)";
   lapsList.innerHTML = ""; // clear laps
 });
 
@@ -71,7 +65,6 @@ stopBtn.addEventListener("click", () => {
   running = false;
   seconds = 0;
   timeDisplay.textContent = "00:00:00";
-  progressHand.style.transform = "rotate(0deg)";
   playPauseBtn.innerHTML = `<i class="fa fa-play"></i>`;
 });
 
