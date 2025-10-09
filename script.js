@@ -40,12 +40,10 @@ playPauseBtn.addEventListener("click", () => {
   if (!running) {
     // Start
     timer = setInterval(updateStopwatch, 1000);
-    playPauseBtn.innerHTML = `<i class="fa fa-pause"></i>`; // swaps to pause icon
     running = true;
   } else {
     // Pause
     clearInterval(timer);
-    playPauseBtn.innerHTML = `<i class="fa fa-play"></i>`; // swaps to play icon
     running = false;
   }
 });
