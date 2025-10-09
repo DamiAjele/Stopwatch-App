@@ -63,7 +63,8 @@ stopBtn.addEventListener("click", () => {
   running = false;
   seconds = 0;
   timeDisplay.textContent = "00:00:00";
-  playPauseBtn.innerHTML = `<i class="fa fa-play"></i>`;
+  playPauseBtn.innerHTML = `<button class="startStop Btn">Play/Pause
+        </button>`;
 });
 
 // lap button
