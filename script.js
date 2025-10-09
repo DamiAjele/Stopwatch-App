@@ -13,7 +13,7 @@ let timer = null;
 let seconds = 0;
 let running = false;
 
-// Function to format time
+// Format time
 function formatTime(sec) {
   let hrs = Math.floor(sec / 3600);
   let mins = Math.floor((sec % 3600) / 60);
@@ -28,7 +28,7 @@ function formatTime(sec) {
   );
 }
 
-// Function to update stopwatch
+// Update stopwatch
 function updateStopwatch() {
   seconds++;
   timeDisplay.textContent = formatTime(seconds);
