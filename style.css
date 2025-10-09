@@ -80,7 +80,7 @@ body.dark-mode .fa-moon {
 
 .time-display {
   font-weight: bold;
-  font-size: 2.5rem;
+  font-size: 3rem;
 }
 
 /* buttons styles*/
@@ -90,11 +90,6 @@ body.dark-mode .fa-moon {
   justify-content: center;
   align-items: center;
   column-gap: 40px;
-}
-
-.buttons > .Btn > i {
-  font-size: 30px;
-  cursor: pointer;
 }
 
 .laps {
@@ -122,7 +117,7 @@ ul > li {
 /* media queries*/
 @media screen and (max-width: 1200px) {
   .time-display {
-    font-size: 2.5rem;
+    font-size: 3rem;
   }
 
   .buttons > .Btn > i {
@@ -145,7 +140,7 @@ ul > li {
 
 @media screen and (max-width: 750px) {
   .time-display {
-    font-size: 2rem;
+    font-size: 2.5rem;
   }
 
   .buttons > .Btn > i {
