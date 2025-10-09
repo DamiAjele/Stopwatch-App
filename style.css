@@ -149,7 +149,7 @@ ul > li {
 
 @media screen and (max-width: 750px) {
   .time-display {
-    font-size: 1.5rem;
+    font-size: 2rem;
   }
 
   .buttons > .Btn > i {
