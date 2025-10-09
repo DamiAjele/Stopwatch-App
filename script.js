@@ -35,7 +35,7 @@ function updateStopwatch() {
 }
 
 // Play/Pause button
-const playPauseBtn = document.querySelector(".startStop");
+const playPauseBtn = document.querySelector(".playPause");
 playPauseBtn.addEventListener("click", () => {
   if (!running) {
     // Start
@@ -63,8 +63,6 @@ stopBtn.addEventListener("click", () => {
   running = false;
   seconds = 0;
   timeDisplay.textContent = "00:00:00";
-  playPauseBtn.innerHTML = `<button class="startStop Btn">Play/Pause
-        </button>`;
 });
 
 // lap button
